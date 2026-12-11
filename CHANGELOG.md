@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/). This file is generated at
 each release from the Conventional Commits: do not edit it by hand.
 
+## [1.2.1] - 2026-12-11
+
+### Fixed
+
+- make the manifest inside the image readable by Gladys ([cd47b61](https://github.com/William-De71/gladys-national-weather-service/commit/cd47b610692608162957b8e919db4338b4a91128))
+
 ## [1.2.0] - 2026-10-25
 
 ### Added
@@ -42,6 +48,7 @@ each release from the Conventional Commits: do not edit it by hand.
 
 * use the National Weather Service logo as the cover ([ae8b04f](https://github.com/William-De71/gladys-national-weather-service/commit/ae8b04ff6b064020ad1791f44416021efdf701dd))
 
+[1.2.1]: https://github.com/William-De71/gladys-national-weather-service/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/William-De71/gladys-national-weather-service/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/William-De71/gladys-national-weather-service/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/William-De71/gladys-national-weather-service/compare/v1.0.0...v1.1.0
